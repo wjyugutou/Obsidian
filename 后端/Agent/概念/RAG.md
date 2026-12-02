@@ -2,6 +2,8 @@ Retrieval 检索
 Augmented 增强 
 Generation 生成
 
+## **是一种“检索 + 大模型生成”的技术框架**
+
 ## agent回答前的准备部分
 ### 分片 
 #### Embeding
